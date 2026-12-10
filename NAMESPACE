@@ -1,0 +1,4 @@
+useDynLib(cvgmfm, .registration = TRUE)
+export(cvgmfm, gmfm)
+importFrom(Rcpp, sourceCpp)
+importFrom(stats, glm.control, glm.fit, lm.fit, poisson, rbinom, rnorm)

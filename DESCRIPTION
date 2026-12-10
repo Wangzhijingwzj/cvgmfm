@@ -1,0 +1,16 @@
+Package: cvgmfm
+Type: Package
+Title: Cross-Validation for Generalized Matrix Factor Models
+Version: 0.1.0
+Authors@R: person("Zhijing", "Wang", role = c("aut", "cre"),
+    email = "wangzhijing@bnu.edu.cn",
+    comment = "School of Statistics, Beijing Normal University")
+Description: Implements cross-validation for determining the numbers of row
+    and column factors in generalized matrix factor models. Three splitting schemes are provided,
+    namely entrywise splitting, fiberwise splitting and information splitting,
+    each with a naive and a penalized criterion. The model is fitted by
+    alternating maximization, which also handles missing observations.
+License: GPL-3
+Encoding: UTF-8
+Imports: Rcpp, stats
+LinkingTo: Rcpp, RcppArmadillo
